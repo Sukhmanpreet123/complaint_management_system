@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom variables */
+@layer base {
+  :root {
+    --background: hsl(0, 0%, 100%); /* white */
+    --foreground: hsl(222, 84%, 5%); /* black */
+
+    --primary: hsl(211, 100%, 40%);
+    --primary-foreground: hsl(210, 40%, 98%);
+    
+    /* Add other custom variables */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-gray-300; /* Example: apply border using Tailwind's utility */
+  }
+
+  body {
+    background-color: var(--background); /* Using custom variable for background */
+    color: var(--foreground); /* Using custom variable for text color */
+  }
+}
